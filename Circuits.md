@@ -5,4 +5,4 @@
 
 # RECEIVER CIRCUIT
 
-https://joshjoy.in/wp-content/uploads/2024/03/image-1.png
+![](https://joshjoy.in/wp-content/uploads/2024/03/image-1.png)
